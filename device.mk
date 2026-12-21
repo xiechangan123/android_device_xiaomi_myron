@@ -55,8 +55,7 @@ PRODUCT_COPY_FILES += \
 
 # Sensors
 PRODUCT_PACKAGES += \
-    sensors.qsh_wrapper \
-    SensorsTorchMonitor
+    sensors.qsh_wrapper
 
 # USB
 PRODUCT_COPY_FILES += \
