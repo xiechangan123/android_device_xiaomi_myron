@@ -1568,6 +1568,7 @@ odm/etc/sensors/config/sx937x_reg_0.json
 odm/etc/cit_param_config.json
 
 # Touchfeature
+odm/bin/hw/vendor.xiaomi.hw.touchfeature-service
 odm/bin/toucheventcheck
 odm/lib64/libtouchreport_alg.so
 odm/lib64/libtouchreport_hal.so
